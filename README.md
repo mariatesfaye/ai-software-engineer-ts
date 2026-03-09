@@ -58,6 +58,34 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **Why does your fix solve it?**
 - **One realistic case / edge case your tests still don’t cover**
 
+## Run locally
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Run the test suite:
+
+```bash
+npm test
+```
+
+## Run with Docker
+
+1. Build the image:
+
+```bash
+docker build -t ai-software-engineer-assignment-ts .
+```
+
+2. Run the test suite in the container:
+
+```bash
+docker run --rm ai-software-engineer-assignment-ts
+```
+
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
